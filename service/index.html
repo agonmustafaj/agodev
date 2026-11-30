@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M50ZWX5KMQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M50ZWX5KMQ');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function () {
+      var PORTFOLIO = 'https://agonmustafaj.com';
+      function absolutize(value) {
+        if (!value) return value;
+        if (value.charAt(0) === '/' && value.charAt(1) !== '/') return PORTFOLIO + value;
+        return value;
+      }
+      function absolutizeSrcset(value) {
+        if (!value) return value;
+        return value.split(',').map(function (part) {
+          var trimmed = part.trim();
+          if (!trimmed) return trimmed;
+          var space = trimmed.search(/\s/);
+          var url = space === -1 ? trimmed : trimmed.slice(0, space);
+          var rest = space === -1 ? '' : trimmed.slice(space);
+          return absolutize(url) + rest;
+        }).join(', ');
+      }
+      function fixNode(node) {
+        if (!node || node.nodeType !== 1) return;
+        if (node.tagName === 'LINK') return;
+        if (node.hasAttribute && node.hasAttribute('href')) {
+          var href = node.getAttribute('href');
+          var nextHref = absolutize(href);
+          if (nextHref !== href) node.setAttribute('href', nextHref);
+        }
+        if (node.hasAttribute && node.hasAttribute('src')) {
+          var src = node.getAttribute('src');
+          var nextSrc = absolutize(src);
+          if (nextSrc !== src) node.setAttribute('src', nextSrc);
+        }
+        if (node.hasAttribute && node.hasAttribute('srcset')) {
+          var srcset = node.getAttribute('srcset');
+          var nextSrcset = absolutizeSrcset(srcset);
+          if (nextSrcset !== srcset) node.setAttribute('srcset', nextSrcset);
+        }
+      }
+      function fixTree(root) {
+        if (!root) return;
+        fixNode(root);
+        if (!root.querySelectorAll) return;
+        var nodes = root.querySelectorAll('a[href^="/"],img[src^="/"],img[srcset],script[src^="/"],source[src^="/"],source[srcset]');
+        for (var i = 0; i < nodes.length; i++) fixNode(nodes[i]);
+      }
+      if (typeof MutationObserver === 'function') {
+        new MutationObserver(function (records) {
+          for (var i = 0; i < records.length; i++) {
+            var added = records[i].addedNodes;
+            for (var j = 0; j < added.length; j++) fixTree(added[j]);
+          }
+        }).observe(document.documentElement, { childList: true, subtree: true });
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () { fixTree(document); });
+      } else {
+        fixTree(document);
+      }
+    })();
+  </script>
+  <title>SEO and Web Services | AgoDev</title>
+  <meta name="description" content="SEO and web development services from AgoDev in Prishtina: technical SEO, on-page work, audits, custom business websites, multilingual sites, launch and indexing.">
+  <meta name="author" content="Agon Mustafaj">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://agodev.agonmustafaj.com/service/">
+  <link rel="author" href="https://agonmustafaj.com/about/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AgoDev">
+  <meta property="og:title" content="SEO and Web Services | AgoDev">
+  <meta property="og:description" content="SEO and web development services from AgoDev in Prishtina: technical SEO, on-page work, audits, custom business websites, multilingual sites, launch and indexing.">
+  <meta property="og:url" content="https://agodev.agonmustafaj.com/service/">
+  <meta property="og:image" content="https://agonmustafaj.com/assets/images/banner.png?v=20261015og">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="AgoDev SEO and web services">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEO and Web Services | AgoDev">
+  <meta name="twitter:description" content="SEO and web development services from AgoDev in Prishtina: technical SEO, on-page work, audits, custom business websites, multilingual sites, launch and indexing.">
+  <meta name="twitter:image" content="https://agonmustafaj.com/assets/images/banner.png?v=20261015og">
+  <meta name="twitter:image:alt" content="AgoDev SEO and web services">
+  <link rel="icon" type="image/svg+xml" href="https://agonmustafaj.com/assets/images/favicon.svg?v=20261128f">
+  <link rel="icon" type="image/png" sizes="96x96" href="https://agonmustafaj.com/assets/images/favicon-96.png?v=20261128f">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://agonmustafaj.com/assets/images/favicon-32.png?v=20261128f">
+  <link rel="icon" href="https://agonmustafaj.com/favicon.ico?v=20261128f" sizes="any">
+  <link rel="apple-touch-icon" href="https://agonmustafaj.com/assets/images/apple-touch-icon.png?v=20261128f">
+  <link rel="manifest" href="https://agonmustafaj.com/site.webmanifest?v=20261128f">
+  <meta name="apple-mobile-web-app-title" content="AgoDev">
+  <script>try{document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"></noscript>
+  <link rel="stylesheet" href="https://agonmustafaj.com/css/style.css?v=20261126a">
+  <link rel="stylesheet" href="https://agonmustafaj.com/css/home-redesign.css?v=20261127q">
+  <link rel="stylesheet" href="https://agodev.agonmustafaj.com/css/agodev-redesign.css?v=20261130service">
+  <link rel="stylesheet" href="https://agodev.agonmustafaj.com/css/contact-form.css?v=20261128logo">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://agodev.agonmustafaj.com/service/",
+        "url": "https://agodev.agonmustafaj.com/service/",
+        "name": "SEO and Web Services | AgoDev",
+        "description": "SEO and web development services from AgoDev in Prishtina: technical SEO, on-page work, audits, custom business websites, multilingual sites, launch and indexing.",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://agodev.agonmustafaj.com/#website" },
+        "about": { "@id": "https://agonmustafaj.com/#agodev" },
+        "mainEntity": { "@id": "https://agodev.agonmustafaj.com/service/#list" }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://agodev.agonmustafaj.com/service/#list",
+        "name": "AgoDev SEO and web services",
+        "numberOfItems": 12,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Technical SEO" },
+          { "@type": "ListItem", "position": 2, "name": "On-page SEO" },
+          { "@type": "ListItem", "position": 3, "name": "SEO audits" },
+          { "@type": "ListItem", "position": 4, "name": "Keyword research" },
+          { "@type": "ListItem", "position": 5, "name": "Search structure" },
+          { "@type": "ListItem", "position": 6, "name": "Local SEO" },
+          { "@type": "ListItem", "position": 7, "name": "Custom business websites" },
+          { "@type": "ListItem", "position": 8, "name": "Website redesign" },
+          { "@type": "ListItem", "position": 9, "name": "Multilingual websites" },
+          { "@type": "ListItem", "position": 10, "name": "Landing pages" },
+          { "@type": "ListItem", "position": 11, "name": "Performance and Core Web Vitals" },
+          { "@type": "ListItem", "position": 12, "name": "Launch and indexing" }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://agodev.agonmustafaj.com/service/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "AgoDev", "item": "https://agodev.agonmustafaj.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://agodev.agonmustafaj.com/service/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="agodev-service" class="site-redesign">
+
+  <div id="site-header"></div>
+
+  <main>
+    <header class="page-header">
+      <div class="container">
+        <span class="label">Services</span>
+        <h1>SEO and web services</h1>
+        <p>Search work and websites through AgoDev. Pick what you need, or combine SEO and development in one project.</p>
+        <nav class="agodev-jumps" aria-label="AgoDev">
+          <a href="https://agodev.agonmustafaj.com/service/" aria-current="page">Services</a>
+          <a href="https://agodev.agonmustafaj.com/#projects">Projects</a>
+          <a href="https://agodev.agonmustafaj.com/#process">Process</a>
+          <a href="https://agodev.agonmustafaj.com/#start">Start a project</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section" style="padding-top:0" aria-labelledby="seo-services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">SEO</span>
+          <h2 id="seo-services-heading">Search services</h2>
+          <p>Technical and on-page work so the business can be found and understood in search.</p>
+        </div>
+        <div class="service-list what-i-do-grid">
+          <article class="what-i-do-card reveal">
+            <h3>Technical SEO</h3>
+            <p>Crawlability, indexing, site structure and audits so search engines can reach the right pages.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>On-page SEO</h3>
+            <p>Titles, meta descriptions, headings and content structured for clear search intent.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>SEO audits</h3>
+            <p>A full pass on indexing, speed, structure and Search Console issues, with a fix list.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Keyword research</h3>
+            <p>Queries tied to the business, mapped to pages people should find and convert on.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Search structure</h3>
+            <p>Internal links and page architecture so people and crawlers move through the site cleanly.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Local SEO</h3>
+            <p>Local visibility for Kosovo and nearby markets: location pages, NAP consistency and maps signals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="web-services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Web</span>
+          <h2 id="web-services-heading">Website services</h2>
+          <p>Custom business sites in clean HTML, CSS and JavaScript, built to ship and stay maintainable.</p>
+        </div>
+        <div class="service-list what-i-do-grid">
+          <article class="what-i-do-card reveal">
+            <h3>Custom business websites</h3>
+            <p>A site from brief to live: structure, design, build and contact paths that match the company.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Website redesign</h3>
+            <p>Replace an outdated site with a faster, clearer layout without losing the pages that already rank.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Multilingual websites</h3>
+            <p>Albanian, English and more: language structure, hreflang and content that stays consistent.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Landing pages</h3>
+            <p>Focused pages for a service, offer or campaign, with clear CTAs and search-ready copy.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Performance and Core Web Vitals</h3>
+            <p>Speed, image delivery and layout stability so the site feels sharp on phone and desktop.</p>
+          </article>
+          <article class="what-i-do-card reveal">
+            <h3>Launch and indexing</h3>
+            <p>Go live with sitemap checks, Search Console setup and contact paths that actually work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-cta-section" aria-labelledby="service-cta-heading">
+      <div class="container">
+        <div class="services-cta reveal">
+          <span class="label">Start a project</span>
+          <h2 id="service-cta-heading">Need SEO, a website, or both?</h2>
+          <p>Send a short brief on AgoDev, or open the portfolio contact page for email, phone and LinkedIn.</p>
+          <div class="btn-group">
+            <a href="https://agodev.agonmustafaj.com/#start" class="btn btn-primary">Send a project brief</a>
+            <a href="https://agonmustafaj.com/contact/" class="btn btn-secondary">All contact options</a>
+            <a href="https://agonmustafaj.com/improve-seo/" class="btn btn-ghost">Paid SEO audit &amp; fixes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://agonmustafaj.com/js/data.js?v=20261127p" defer></script>
+  <script src="https://agonmustafaj.com/js/i18n.js?v=20261128sq" defer></script>
+  <script src="https://agonmustafaj.com/js/script.js?v=20261127p" defer></script>
+  <script defer>
+    (function () {
+      function ensureLogo() {
+        var nav = document.getElementById('hr-nav');
+        if (!nav) return;
+        var brand = nav.querySelector('.hr-nav-logo, .hr-wordmark');
+        if (!brand) return;
+        var logoSrc = 'https://agonmustafaj.com/assets/images/logo-nav-dark-168.png';
+        var logoSrcset =
+          'https://agonmustafaj.com/assets/images/logo-nav-dark-168.png 166w, ' +
+          'https://agonmustafaj.com/assets/images/logo-nav-dark-336.png 333w, ' +
+          'https://agonmustafaj.com/assets/images/logo-nav-dark-536.png 536w';
+        var logoSizes = '(max-width: 1099px) min(168px, 46vw), 168px';
+        var img = brand.querySelector('img');
+        if (brand.classList.contains('hr-nav-logo') && img) {
+          img.setAttribute('src', logoSrc);
+          img.setAttribute('srcset', logoSrcset);
+          img.setAttribute('sizes', logoSizes);
+          return;
+        }
+        var a = document.createElement('a');
+        a.href = 'https://agonmustafaj.com/';
+        a.className = 'hr-nav-logo';
+        a.setAttribute('aria-label', 'Agon Mustafaj Home');
+        a.innerHTML = '<img src="' + logoSrc + '" srcset="' + logoSrcset + '" sizes="' + logoSizes + '" alt="Agon Mustafaj" width="168" height="36" decoding="async">';
+        brand.replaceWith(a);
+      }
+      function ensureBackTop() {
+        var btn = document.getElementById('hr-back-top');
+        if (!btn) {
+          btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'hr-back-top';
+          btn.id = 'hr-back-top';
+          btn.setAttribute('aria-label', 'Back to top');
+          btn.textContent = '↑';
+          document.body.appendChild(btn);
+        }
+        if (btn.getAttribute('data-hr-back-bound') === '1') return;
+        btn.setAttribute('data-hr-back-bound', '1');
+        btn.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        function onScroll() {
+          btn.classList.toggle('is-visible', window.scrollY > 480);
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+      }
+      function boot() {
+        ensureLogo();
+        ensureBackTop();
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () { setTimeout(boot, 0); });
+      } else {
+        setTimeout(boot, 0);
+      }
+      setTimeout(boot, 400);
+    })();
+  </script>
+</body>
+</html>

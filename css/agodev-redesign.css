@@ -469,6 +469,26 @@ body.site-redesign #start {
   scroll-margin-top: calc(var(--hr-nav-h) + 1.25rem);
 }
 
+/* Dedicated /service/ listing */
+body.site-redesign .service-list.what-i-do-grid {
+  gap: 1rem;
+}
+
+body.site-redesign .service-list .what-i-do-card {
+  min-height: 0;
+}
+
+body.site-redesign .service-list .what-i-do-card h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.05rem;
+}
+
+body.site-redesign .service-list .what-i-do-card p {
+  margin: 0;
+  color: var(--hr-text-2);
+  font-size: 0.95rem;
+}
+
 body.site-redesign .hr-nav-logo {
   display: inline-flex;
   align-items: center;
