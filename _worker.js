@@ -381,11 +381,25 @@ async function handleContact(request, env) {
 }
 
 
+function htmlCanonicalUrl(requestUrl) {
+  const url = new URL(requestUrl);
+  const pathname = url.pathname || '/';
+  const hasFileExtension = /\/[^/]+\.[^/]+$/.test(pathname);
+  if (hasFileExtension) {
+    return url.origin + pathname;
+  }
+  if (pathname === '/') {
+    return url.origin + '/';
+  }
+  const withSlash = pathname.endsWith('/') ? pathname : pathname + '/';
+  return url.origin + withSlash;
+}
+
 function withHtmlSeoHeaders(response, requestUrl) {
   const contentType = response.headers.get('Content-Type') || '';
   if (!contentType.includes('text/html')) return response;
   const headers = new Headers(response.headers);
-  const canonical = new URL('/', requestUrl).origin + '/';
+  const canonical = htmlCanonicalUrl(requestUrl);
   headers.set('Link', '<' + canonical + '>; rel="canonical"');
   headers.set('Content-Signal', 'search=yes, ai-train=no');
   return new Response(response.body, {
