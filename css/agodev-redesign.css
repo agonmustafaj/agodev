@@ -119,11 +119,24 @@ body.site-redesign .agodev-mark {
   margin-inline: auto;
 }
 
-body.site-redesign .agodev-mark span {
+body.site-redesign .agodev-mark > span {
   background: var(--hr-gradient);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+body.site-redesign .agodev-title-tail {
+  display: block;
+  margin-top: 0.35em;
+  font-size: clamp(1.05rem, 2.6vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--hr-text-2);
+  background: none;
+  -webkit-background-clip: unset;
+  background-clip: unset;
 }
 
 body.site-redesign .page-header p,
