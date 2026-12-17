@@ -113,7 +113,7 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="https://agonmustafaj.com/css/style.css?v=20261126a">
   <link rel="stylesheet" href="https://agonmustafaj.com/css/home-redesign.css?v=20261127q">
-  <link rel="stylesheet" href="https://agodev.agonmustafaj.com/css/agodev-redesign.css?v=20261130service">
+  <link rel="stylesheet" href="https://agodev.agonmustafaj.com/css/agodev-redesign.css?v=20261217mark">
   <link rel="stylesheet" href="https://agodev.agonmustafaj.com/css/contact-form.css?v=20261128logo">
   <script type="application/ld+json">
   {
@@ -423,7 +423,7 @@
 
   <script src="https://agonmustafaj.com/js/data.js?v=20261214flori" defer></script>
   <script src="https://agonmustafaj.com/js/i18n.js?v=20261128sq" defer></script>
-  <script src="https://agonmustafaj.com/js/script.js?v=20261217mainsite" defer></script>
+  <script src="https://agonmustafaj.com/js/script.js?v=20261217mark" defer></script>
   <script src="https://agonmustafaj.com/js/analytics-events.js?v=20261217ga" defer></script>
   <script defer>
     (function () {
@@ -432,24 +432,28 @@
         if (!nav) return;
         var brand = nav.querySelector('.hr-nav-logo, .hr-wordmark');
         if (!brand) return;
-        var logoSrc = 'https://agonmustafaj.com/assets/images/logo-nav-dark-168.png';
+        // AgoDev header uses the AM mark only (no AGON MUSTAFAJ wordmark text).
+        var logoSrc = 'https://agonmustafaj.com/assets/images/logo-nav-mark-168.png';
         var logoSrcset =
-          'https://agonmustafaj.com/assets/images/logo-nav-dark-168.png 166w, ' +
-          'https://agonmustafaj.com/assets/images/logo-nav-dark-336.png 333w, ' +
-          'https://agonmustafaj.com/assets/images/logo-nav-dark-536.png 536w';
-        var logoSizes = '(max-width: 1099px) min(168px, 46vw), 168px';
+          'https://agonmustafaj.com/assets/images/logo-nav-mark-168.png 82w, ' +
+          'https://agonmustafaj.com/assets/images/logo-nav-mark-336.png 164w, ' +
+          'https://agonmustafaj.com/assets/images/logo-nav-mark-536.png 263w';
+        var logoSizes = '82px';
         var img = brand.querySelector('img');
         if (brand.classList.contains('hr-nav-logo') && img) {
           img.setAttribute('src', logoSrc);
           img.setAttribute('srcset', logoSrcset);
           img.setAttribute('sizes', logoSizes);
+          img.setAttribute('alt', 'AgoDev');
+          img.setAttribute('width', '82');
+          img.setAttribute('height', '36');
           return;
         }
         var a = document.createElement('a');
         a.href = 'https://agodev.agonmustafaj.com/';
         a.className = 'hr-nav-logo';
         a.setAttribute('aria-label', 'AgoDev Home');
-        a.innerHTML = '<img src="' + logoSrc + '" srcset="' + logoSrcset + '" sizes="' + logoSizes + '" alt="Agon Mustafaj" width="168" height="36" decoding="async">';
+        a.innerHTML = '<img src="' + logoSrc + '" srcset="' + logoSrcset + '" sizes="' + logoSizes + '" alt="AgoDev" width="82" height="36" decoding="async">';
         brand.replaceWith(a);
       }
       function ensureBackTop() {
