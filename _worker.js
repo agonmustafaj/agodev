@@ -416,6 +416,12 @@ export default {
     if (path === '/api/contact') {
       return handleContact(request, env);
     }
+    if (path === '/services') {
+      return Response.redirect(url.origin + '/service/', 301);
+    }
+    if (path === '/agodev') {
+      return Response.redirect(url.origin + '/', 301);
+    }
     const assets = runtimeEnv(env).ASSETS;
     if (!assets || typeof assets.fetch !== 'function') {
       return new Response('ASSETS binding missing', { status: 500 });
