@@ -285,14 +285,14 @@ body.site-redesign .agodev-mark > span:not(.agodev-title-tail) {
 body.site-redesign .agodev-title-tail {
   display: block;
   margin-top: 0.55em;
-  font-family: var(--hr-font-body);
-  font-size: clamp(0.95rem, 2.1vw, 1.15rem);
-  font-weight: 600;
-  line-height: 1.35;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-family: var(--hr-font-display);
+  font-size: clamp(1.15rem, 2.4vw, 1.55rem);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-transform: none;
   color: var(--hr-text-2);
-  font-style: normal;
+  font-style: italic;
 }
 
 body.site-redesign .page-header p,
@@ -320,6 +320,16 @@ body.site-redesign .section-header h2 {
 
 body.site-redesign .section {
   padding: clamp(3.25rem, 7vw, 5.25rem) 0;
+}
+
+body.site-redesign .section > .container > h2 {
+  margin: 0 0 0.7rem;
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+  line-height: 1.15;
+}
+
+body.site-redesign .section > .container > h2 + p {
+  margin-top: 0;
 }
 
 body.site-redesign .btn {
